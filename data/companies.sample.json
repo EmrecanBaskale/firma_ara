@@ -1,0 +1,158 @@
+[
+  {
+    "id": "1",
+    "name": "Anadolu Çelik San. ve Tic. A.Ş.",
+    "address": "Organize Sanayi Bölgesi 5. Cad. No:12",
+    "city": "İstanbul",
+    "phone": "0212 555 10 20",
+    "sector": "Metal ve Çelik",
+    "website": "https://anadolucelik.example.com",
+    "social": { "linkedin": "https://linkedin.com/company/anadolucelik" }
+  },
+  {
+    "id": "2",
+    "name": "Ege Tekstil Ltd. Şti.",
+    "address": "1. Sanayi Sitesi B Blok No:45",
+    "city": "İzmir",
+    "phone": "0232 444 30 40",
+    "sector": "Tekstil",
+    "website": "https://egetekstil.example.com",
+    "social": { "instagram": "https://instagram.com/egetekstil" }
+  },
+  {
+    "id": "3",
+    "name": "Marmara Gıda Üretim A.Ş.",
+    "address": "Gıda İhtisas OSB No:7",
+    "city": "Bursa",
+    "phone": "0224 333 50 60",
+    "sector": "Gıda",
+    "website": "https://marmaragida.example.com",
+    "social": { "facebook": "https://facebook.com/marmaragida", "instagram": "https://instagram.com/marmaragida" }
+  },
+  {
+    "id": "4",
+    "name": "Akdeniz Lojistik ve Taşımacılık",
+    "address": "Liman Cad. No:88",
+    "city": "Mersin",
+    "phone": "0324 222 70 80",
+    "sector": "Lojistik",
+    "website": "https://akdenizlojistik.example.com"
+  },
+  {
+    "id": "5",
+    "name": "Başkent Yazılım Teknolojileri A.Ş.",
+    "address": "Teknopark Çankaya No:3 Kat:4",
+    "city": "Ankara",
+    "phone": "0312 666 90 10",
+    "sector": "Bilgi Teknolojileri",
+    "website": "https://baskentyazilim.example.com",
+    "social": {
+      "linkedin": "https://linkedin.com/company/baskentyazilim",
+      "twitter": "https://twitter.com/baskentyazilim"
+    }
+  },
+  {
+    "id": "6",
+    "name": "Karadeniz Mobilya İmalat",
+    "address": "Mobilyacılar Sitesi No:21",
+    "city": "Trabzon",
+    "phone": "0462 111 20 30",
+    "sector": "Mobilya",
+    "website": "https://karadenizmobilya.example.com",
+    "social": { "instagram": "https://instagram.com/karadenizmobilya" }
+  },
+  {
+    "id": "7",
+    "name": "Toros İnşaat ve Yapı Malzemeleri",
+    "address": "Atatürk Bulvarı No:156",
+    "city": "Adana",
+    "phone": "0322 999 40 50",
+    "sector": "İnşaat",
+    "website": "https://torosinsaat.example.com"
+  },
+  {
+    "id": "8",
+    "name": "Boğaziçi Kimya Sanayi Ltd. Şti.",
+    "address": "Kimya İhtisas OSB No:14",
+    "city": "Kocaeli",
+    "phone": "0262 777 60 70",
+    "sector": "Kimya",
+    "website": "https://bogazicikimya.example.com",
+    "social": { "linkedin": "https://linkedin.com/company/bogazicikimya" }
+  },
+  {
+    "id": "9",
+    "name": "Konya Tarım Makineleri A.Ş.",
+    "address": "Sanayi Mah. 3. Cad. No:9",
+    "city": "Konya",
+    "phone": "0332 888 80 90",
+    "sector": "Makine ve Tarım",
+    "website": "https://konyatarim.example.com",
+    "social": { "facebook": "https://facebook.com/konyatarimmakineleri" }
+  },
+  {
+    "id": "10",
+    "name": "Ankara Dijital Pazarlama Ajansı",
+    "address": "Kızılay Mah. Atatürk Bulvarı No:60 Kat:2",
+    "city": "Ankara",
+    "phone": "0312 333 10 11",
+    "sector": "Reklam ve Pazarlama",
+    "website": "https://ankaradijital.example.com",
+    "social": {
+      "instagram": "https://instagram.com/ankaradijital",
+      "linkedin": "https://linkedin.com/company/ankaradijital"
+    }
+  },
+  {
+    "id": "11",
+    "name": "Gaziantep Baharat ve Kuruyemiş Tic. Ltd.",
+    "address": "Bakırcılar Çarşısı No:33",
+    "city": "Gaziantep",
+    "phone": "0342 555 70 80",
+    "sector": "Gıda",
+    "website": "https://gaziantepbaharat.example.com",
+    "social": { "instagram": "https://instagram.com/gaziantepbaharat" }
+  },
+  {
+    "id": "12",
+    "name": "Antalya Turizm ve Seyahat Hizmetleri",
+    "address": "Lara Cad. No:212",
+    "city": "Antalya",
+    "phone": "0242 444 20 30",
+    "sector": "Turizm",
+    "website": "https://antalyaturizm.example.com",
+    "social": {
+      "facebook": "https://facebook.com/antalyaturizm",
+      "instagram": "https://instagram.com/antalyaturizm"
+    }
+  },
+  {
+    "id": "13",
+    "name": "Samsun Elektronik ve Otomasyon",
+    "address": "19 Mayıs Mah. Sanayi Sk. No:5",
+    "city": "Samsun",
+    "phone": "0362 666 40 50",
+    "sector": "Elektronik",
+    "website": "https://samsunelektronik.example.com"
+  },
+  {
+    "id": "14",
+    "name": "İstanbul Hukuk ve Danışmanlık Bürosu",
+    "address": "Levent Mah. Büyükdere Cad. No:201 Kat:9",
+    "city": "İstanbul",
+    "phone": "0212 222 90 91",
+    "sector": "Hukuk ve Danışmanlık",
+    "website": "https://istanbulhukuk.example.com",
+    "social": { "linkedin": "https://linkedin.com/company/istanbulhukuk" }
+  },
+  {
+    "id": "15",
+    "name": "Eskişehir Plastik Enjeksiyon San.",
+    "address": "OSB 2. Bölge No:18",
+    "city": "Eskişehir",
+    "phone": "0222 333 60 61",
+    "sector": "Plastik ve Ambalaj",
+    "website": "https://eskisehirplastik.example.com",
+    "social": { "linkedin": "https://linkedin.com/company/eskisehirplastik" }
+  }
+]

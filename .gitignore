@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# scraper output (regenerable; data/companies.sample.json stays tracked as fixture)
+/data/companies.json
